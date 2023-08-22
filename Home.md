@@ -12,7 +12,8 @@ Version 0.3 had added the ability to use the keyboard.
 Version 0.4 enhanced the Keyboard writing experience 
 
 Versions 0.5-0.7 added acpi, memory management and other stuff.
-[Image of STB OS 0.7]
+
+[Image of STB OS 0.7, you can see that it looks a bit like the commodore64 basic]
 
 ![IMG_20221213_215629022_HDR](https://github.com/Kiriuxa2010/S.T.B.-OS/assets/71524929/93bc5922-e226-4f82-b023-305f2c2a6c94)
 
