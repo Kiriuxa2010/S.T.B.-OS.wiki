@@ -21,3 +21,5 @@ Versions 0.5-0.7 added acpi, memory management and other stuff.
 Versions 0.8-0.9 added Visual enhancements and “Shortcuts” were added.
 [See Main page for image of Stb os 0.9]
 
+The goal of stb os now changed to being an os similar to msdos(thus the visual change) and to run a simple program in the os
+
