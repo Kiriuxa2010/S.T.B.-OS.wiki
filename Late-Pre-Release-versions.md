@@ -1,0 +1,1 @@
+Versions 0.8-0.9 added Visual enhancements and “Shortcuts” were added. [See Main page for image of Stb os 0.9]
