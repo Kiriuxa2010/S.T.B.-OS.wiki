@@ -22,5 +22,7 @@ Versions 0.5-0.7 added acpi, memory management and other stuff.
 Versions 0.8-0.9 added Visual enhancements and “Shortcuts” were added.
 [See Main page for image of Stb os 0.9]
 
+Version 0.9.8 of Admiralix OS added maybe one of the most important and useful things in the whole OS, it has added commands.
+
 The goal of stb os now changed to being an os similar to msdos(thus the visual change) and to run a simple program in the os
 
